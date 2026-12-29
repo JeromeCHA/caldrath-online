@@ -1,0 +1,29 @@
+# Caldrath Online
+
+An online fantasy role-playing game for Windows, to play alone or with friends over Steam.
+
+## How to play
+
+1. Download **CaldrathLauncher.exe** from the [latest release](../../releases/latest).
+2. Start it. It installs the game, keeps it up to date, and shows **PLAY** when everything is ready.
+3. Start Steam before you play if you want to meet your friends. Without Steam you can play alone.
+
+Windows may warn you about an unknown program the first time, because the launcher is not signed. Choose "More info" and then "Run anyway" if you trust this page.
+
+This page only holds the finished game. Your characters are saved on your own computer.
+
+---
+
+# Caldrath Online (français)
+
+Un jeu de rôle fantastique en ligne pour Windows, à jouer seul ou avec des amis sur Steam.
+
+## Comment jouer
+
+1. Téléchargez **CaldrathLauncher.exe** depuis la [dernière version](../../releases/latest).
+2. Lancez-le. Il installe le jeu, le tient à jour et affiche **JOUER** quand tout est prêt.
+3. Lancez Steam avant de jouer si vous voulez retrouver vos amis. Sans Steam, on peut jouer seul.
+
+La première fois, Windows peut vous mettre en garde contre un programme inconnu, car le lanceur n'est pas signé. Choisissez « Informations complémentaires », puis « Exécuter quand même », si vous faites confiance à cette page.
+
+Le jeu et le lanceur suivent la langue de Windows. On peut en changer d'un clic. Vos personnages sont enregistrés sur votre ordinateur.
