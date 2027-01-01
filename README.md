@@ -12,7 +12,7 @@ Windows may warn you about an unknown program the first time, because the launch
 
 ## The guide
 
-[Download the complete guide (PDF, in French)](https://github.com/JeromeCHA/caldrath-online/releases/download/guide/Caldrath-Online-Guide.pdf): where to gain experience, classes, maps, quests, monsters, pets and equipment.
+[Download the complete guide (PDF)](https://github.com/JeromeCHA/caldrath-online/releases/download/guide/Caldrath-Online-Guide-EN.pdf): where to gain experience, classes, maps, quests, monsters, pets and equipment.
 
 This page only holds the finished game. Your characters are saved on your own computer.
 
