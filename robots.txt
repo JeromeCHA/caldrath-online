@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeromecha.github.io/caldrath-online/sitemap.xml
