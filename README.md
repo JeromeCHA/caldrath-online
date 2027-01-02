@@ -12,7 +12,7 @@ Windows may warn you about an unknown program the first time, because the launch
 
 ## The guide
 
-[Download the complete guide (PDF)](https://github.com/JeromeCHA/caldrath-online/releases/download/guide/Caldrath-Online-Guide-EN.pdf): where to gain experience, classes, maps, quests, monsters, pets and equipment.
+[Open the guide](https://jeromecha.github.io/caldrath-online/en/index.html), on phone or PC: where to gain experience, classes, maps, quests, monsters, pets and equipment.
 
 This page only holds the finished game. Your characters are saved on your own computer.
 
@@ -32,6 +32,6 @@ La première fois, Windows peut vous mettre en garde contre un programme inconnu
 
 ## Le guide
 
-[Télécharger le guide complet (PDF)](https://github.com/JeromeCHA/caldrath-online/releases/download/guide/Caldrath-Online-Guide.pdf) : où gagner de l'expérience, les classes, les cartes, les quêtes, les créatures, les familiers et l'équipement. Le dernier chapitre contient des secrets, avec un avertissement avant.
+[Ouvrir le guide](https://jeromecha.github.io/caldrath-online/fr/index.html), sur téléphone ou ordinateur : où gagner de l'expérience, les classes, les cartes, les quêtes, les créatures, les familiers et l'équipement.
 
 Le jeu et le lanceur suivent la langue de Windows. On peut en changer d'un clic. Vos personnages sont enregistrés sur votre ordinateur.
